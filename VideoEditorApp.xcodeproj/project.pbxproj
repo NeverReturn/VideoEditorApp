@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8A000101 /* VideoEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000201 /* VideoEditorApp.swift */; };
+		8A000102 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000202 /* MainTabView.swift */; };
+		8A000103 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000203 /* DIContainer.swift */; };
+		8A000104 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000204 /* DesignSystem.swift */; };
+		8A000105 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000205 /* Models.swift */; };
+		8A000106 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000206 /* Project.swift */; };
+		8A000107 /* TimelineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000207 /* TimelineManager.swift */; };
+		8A000108 /* VideoComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000208 /* VideoComposer.swift */; };
+		8A000109 /* MediaImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000209 /* MediaImportService.swift */; };
+		8A00010A /* ProjectRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020A /* ProjectRepository.swift */; };
+		8A00010B /* SmartArranger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020B /* SmartArranger.swift */; };
+		8A00010C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020C /* HomeView.swift */; };
+		8A00010D /* ImagePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020D /* ImagePickerView.swift */; };
+		8A00010E /* GenerationProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020E /* GenerationProgressView.swift */; };
+		8A00010F /* PreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A00020F /* PreviewView.swift */; };
+		8A000110 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000210 /* EditorView.swift */; };
+		8A000111 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000211 /* ExportView.swift */; };
+		8A000112 /* MyProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000212 /* MyProjectsView.swift */; };
+		8A000113 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000213 /* UIComponents.swift */; };
+		8A000114 /* PreviewComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000214 /* PreviewComponents.swift */; };
+		8A000115 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A000215 /* AppConfiguration.swift */; };
+		8A000116 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A000216 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8A000001 /* VideoEditorApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VideoEditorApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A000201 /* VideoEditorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEditorApp.swift; sourceTree = "<group>"; };
+		8A000202 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		8A000203 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		8A000204 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		8A000205 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8A000206 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		8A000207 /* TimelineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineManager.swift; sourceTree = "<group>"; };
+		8A000208 /* VideoComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoComposer.swift; sourceTree = "<group>"; };
+		8A000209 /* MediaImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaImportService.swift; sourceTree = "<group>"; };
+		8A00020A /* ProjectRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectRepository.swift; sourceTree = "<group>"; };
+		8A00020B /* SmartArranger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartArranger.swift; sourceTree = "<group>"; };
+		8A00020C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		8A00020D /* ImagePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerView.swift; sourceTree = "<group>"; };
+		8A00020E /* GenerationProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationProgressView.swift; sourceTree = "<group>"; };
+		8A00020F /* PreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewView.swift; sourceTree = "<group>"; };
+		8A000210 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		8A000211 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		8A000212 /* MyProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyProjectsView.swift; sourceTree = "<group>"; };
+		8A000213 /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		8A000214 /* PreviewComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewComponents.swift; sourceTree = "<group>"; };
+		8A000215 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		8A000216 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8A000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8A000003 = {
+			isa = PBXGroup;
+			children = (
+				8A000004 /* VideoEditorApp */,
+				8A000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8A000004 /* VideoEditorApp */ = {
+			isa = PBXGroup;
+			children = (
+				8A000217 /* App */,
+				8A000218 /* Core */,
+				8A000219 /* Data */,
+				8A00021A /* Presentation */,
+				8A00021B /* Resources */,
+				8A00021C /* Utils */,
+			);
+			sourceTree = "<group>";
+		};
+		8A000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A000001 /* VideoEditorApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8A000217 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8A000201 /* VideoEditorApp.swift */,
+				8A000202 /* MainTabView.swift */,
+				8A000203 /* DIContainer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8A000218 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				8A00021D /* Domain */,
+				8A00021E /* Engine */,
+				8A00021F /* Smart */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		8A000219 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				8A000220 /* Services */,
+				8A000221 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		8A00021A /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				8A000222 /* Views */,
+				8A000223 /* Components */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		8A00021B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8A000216 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8A00021C /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				8A000215 /* AppConfiguration.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		8A00021D /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				8A000204 /* DesignSystem.swift */,
+				8A000205 /* Models.swift */,
+				8A000206 /* Project.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		8A00021E /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				8A000207 /* TimelineManager.swift */,
+				8A000208 /* VideoComposer.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		8A00021F /* Smart */ = {
+			isa = PBXGroup;
+			children = (
+				8A00020B /* SmartArranger.swift */,
+			);
+			path = Smart;
+			sourceTree = "<group>";
+		};
+		8A000220 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8A000209 /* MediaImportService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8A000221 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				8A00020A /* ProjectRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		8A000222 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8A00020C /* HomeView.swift */,
+				8A00020D /* ImagePickerView.swift */,
+				8A00020E /* GenerationProgressView.swift */,
+				8A00020F /* PreviewView.swift */,
+				8A000210 /* EditorView.swift */,
+				8A000211 /* ExportView.swift */,
+				8A000212 /* MyProjectsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8A000223 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				8A000213 /* UIComponents.swift */,
+				8A000214 /* PreviewComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A000010 /* VideoEditorApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A000011 /* Build configuration list for PBXNativeTarget "VideoEditorApp" */;
+			buildPhases = (
+				8A000012 /* Sources */,
+				8A000002 /* Frameworks */,
+				8A000013 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VideoEditorApp;
+			productName = VideoEditorApp;
+			productReference = 8A000001 /* VideoEditorApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8A000020 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					8A000010 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 8A000021 /* Build configuration list for PBXProject "VideoEditorApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 8A000003;
+			productRefGroup = 8A000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A000010 /* VideoEditorApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A000013 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A000116 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A000101 /* VideoEditorApp.swift in Sources */,
+				8A000102 /* MainTabView.swift in Sources */,
+				8A000103 /* DIContainer.swift in Sources */,
+				8A000104 /* DesignSystem.swift in Sources */,
+				8A000105 /* Models.swift in Sources */,
+				8A000106 /* Project.swift in Sources */,
+				8A000107 /* TimelineManager.swift in Sources */,
+				8A000108 /* VideoComposer.swift in Sources */,
+				8A000109 /* MediaImportService.swift in Sources */,
+				8A00010A /* ProjectRepository.swift in Sources */,
+				8A00010B /* SmartArranger.swift in Sources */,
+				8A00010C /* HomeView.swift in Sources */,
+				8A00010D /* ImagePickerView.swift in Sources */,
+				8A00010E /* GenerationProgressView.swift in Sources */,
+				8A00010F /* PreviewView.swift in Sources */,
+				8A000110 /* EditorView.swift in Sources */,
+				8A000111 /* ExportView.swift in Sources */,
+				8A000112 /* MyProjectsView.swift in Sources */,
+				8A000113 /* UIComponents.swift in Sources */,
+				8A000114 /* PreviewComponents.swift in Sources */,
+				8A000115 /* AppConfiguration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8A000030 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8A000031 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8A000032 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Video Maker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要访问相机来拍摄照片用于创建视频";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "需要访问相册来保存生成的视频";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "需要访问相册来选择照片创建视频";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.videoeditor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8A000033 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Video Maker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要访问相机来拍摄照片用于创建视频";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "需要访问相册来保存生成的视频";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "需要访问相册来选择照片创建视频";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.videoeditor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A000011 /* Build configuration list for PBXNativeTarget "VideoEditorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A000032 /* Debug */,
+				8A000033 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A000021 /* Build configuration list for PBXProject "VideoEditorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A000030 /* Debug */,
+				8A000031 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8A000020 /* Project object */;
+}
